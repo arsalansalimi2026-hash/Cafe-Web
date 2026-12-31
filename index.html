@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/src/style.css" rel="stylesheet">
+  <title>Story Brew</title>
+</head>
+<body class="bg-amber-200">
+  <!-- navbar -->
+  <nav>
+    <div class="w-full h-24 bg-yellow-950 fixed top-0 left-0 z-50">
+      <!-- logo -->
+       <ul class="flex gap-8 text-amber-50 justify-around group/nav max-lg:flex-wrap max-lg:justify-between max-lg:content-start max-lg:gap-0">
+        <li><img src="./images/logo.webp" alt="StoryBrew Cafe logo" class="w-48 h-20 pl-3 "></li>
+      
+        <li class="lg:hidden h-24 flex items-center mr-5">
+          <label class="cursor-pointer text-3xl px-2">
+            <input type="checkbox" id="menu-toggle" class="sr-only peer" aria-label="Open menu">
+            <span class="peer-focus-visible:outline-2">☰</span>
+          </label>
+        </li>
+        <li class="mt-8 relative before:content-[''] before:absolute before:top-6 before:left-0 before:bottom-0 before:w-0 before:h-[2px] before:bg-amber-50 hover:before:w-full before:transition-all before:duration-500 cursor-pointer max-lg:hidden max-lg:group-has-[:checked]/nav:block max-lg:basis-full max-lg:mt-0 max-lg:py-3 max-lg:text-center max-lg:bg-yellow-950 ml-36"><a href="#home">Home</a></li>
+        <li class="mt-8 relative before:content-[''] before:absolute before:top-6 before:left-0 before:bottom-0 before:w-0 before:h-[2px] before:bg-amber-50 hover:before:w-full before:transition-all before:duration-500 cursor-pointer max-lg:hidden max-lg:group-has-[:checked]/nav:block max-lg:basis-full max-lg:mt-0 max-lg:py-3 max-lg:text-center max-lg:bg-yellow-950"><a href="#menu">Menu</a></li>
+        <li class="mt-8 relative before:content-[''] before:absolute before:top-6 before:left-0 before:bottom-0 before:w-0 before:h-[2px] before:bg-amber-50 hover:before:w-full before:transition-all before:duration-500 cursor-pointer max-lg:hidden max-lg:group-has-[:checked]/nav:block max-lg:basis-full max-lg:mt-0 max-lg:py-3 max-lg:text-center max-lg:bg-yellow-950"><a href="#stories">Stories</a></li>
+        <li class="mt-8 relative before:content-[''] before:absolute before:top-6 before:left-0 before:bottom-0 before:w-0 before:h-[2px] before:bg-amber-50 hover:before:w-full before:transition-all before:duration-500 cursor-pointer max-lg:hidden max-lg:group-has-[:checked]/nav:block max-lg:basis-full max-lg:mt-0 max-lg:py-3 max-lg:text-center max-lg:bg-yellow-950"><a href="#about">About Us</a></li>
+        <li class="mt-8 relative before:content-[''] before:absolute before:top-6 before:left-0 before:bottom-0 before:w-0 before:h-[2px] before:bg-amber-50 hover:before:w-full before:transition-all before:duration-500 cursor-pointer max-lg:hidden max-lg:group-has-[:checked]/nav:block max-lg:basis-full max-lg:mt-0 max-lg:py-3 max-lg:text-center max-lg:bg-yellow-950"><a href="#contact">Contact</a></li>
+        <li class="mt-8  ml-48 mr-5 border border-amber-50 whitespace-nowrap h-9 py-1 px-3 rounded-[5px] hover:scale-110 transition-all duration-400 lg:max-xl:ml-0 max-lg:hidden max-lg:group-has-[:checked]/nav:block max-lg:basis-full max-lg:m-0 max-lg:w-full max-lg:hover:w-full max-lg:h-auto max-lg:hover:h-auto max-lg:py-3 max-lg:text-center max-lg:bg-yellow-950 max-lg:border-x-0 max-lg:rounded-none"><button class="cursor-pointer ">Reserve a Table</button></li>
+       </ul>
+      
+      
+    </div>
+  </nav>
+
+  <section>
+    <div id="home" class="relative">
+      <img src="./images/hero.webp" alt="Cozy cafe interior with warm hanging lamps" class="w-full h-260 py-24 max-xl:h-[720px] max-xl:pb-8 max-xl:object-cover max-xl:object-bottom max-sm:h-[600px]">
+       <div class="absolute bottom-10 xl:top-[400px] xl:bottom-auto w-180 h-50 pl-4 ml-12 mb-24 rounded-2xl bg-[#6B4226]/70 max-xl:bottom-16 max-xl:left-4 max-xl:right-4 max-xl:w-auto max-xl:max-w-180 max-xl:h-auto max-xl:m-0 max-xl:p-4 max-sm:[&_br]:hidden"><h1 class="font-playfair text-5xl text-white max-md:text-3xl">A Perfect Day Starts With Coffee.</h1><br><h1 class="font-playfair text-3xl text-white max-md:text-xl max-sm:text-base">Discover the rich taste of freshly brewed</h1><br><h1 class="font-playfair text-3xl text-white max-md:text-xl max-sm:text-base">coffee and make every moment special.</h1></div>
+
+    </div>
+    <div id="menu" class="scroll-mt-24">
+      <h1  class="text-4xl font-playfair ml-[36%] max-xl:ml-0 max-xl:text-center max-sm:text-3xl">※ Featured Drinks ※</h1>
+      <br>
+      <h1 class="text-2xl font-playfair text-amber-900 ml-[35%] max-xl:ml-0 max-xl:text-center max-sm:text-lg max-sm:px-4">⁜ The True Taste of Imagination ⁜</h1>
+    </div>
+    <div class="grid grid-cols-4 flex gap-8 ml-16 mt-8 max-xl:ml-0 max-xl:justify-center max-xl:grid-cols-[repeat(2,max-content)] md:max-xl:grid-cols-[repeat(3,max-content)] lg:max-xl:grid-cols-[repeat(4,max-content)] max-sm:gap-3">
+      <div class="bg-amber-700 w-56 h-80 rounded-2xl group overflow-hidden max-[500px]:[zoom:0.72] max-[360px]:[zoom:0.62]"><div class="group-hover:scale-105 transition-all duration-750"><img src="./images/chamomile-tea.webp" alt="Chamomile Tea" class="w-52 h-36  pl-4 pt-3 "><h1 class="text-black text-3xl ml-2">Chamomile Tea</h1></div><button class="w-36 h-8 rounded-[5px] mt-16 ml-10 text-white bg-lime-950">Order</button></div>
+      <div class="bg-amber-700 w-56 h-80 rounded-2xl group overflow-hidden max-[500px]:[zoom:0.72] max-[360px]:[zoom:0.62]"><div class="group-hover:scale-105 transition-all duration-750"><img src="./images/mint-tea.webp" alt="Mint Tea" class="w-52 h-36  pl-4 pt-3 "><h1 class="text-black text-3xl ml-12">Mint Tea</h1></div><button class="w-36 h-8 rounded-[5px] mt-16 ml-10 text-white bg-lime-950">Order</button></div>
+      <div class="bg-amber-700 w-56 h-80 rounded-2xl group overflow-hidden max-[500px]:[zoom:0.72] max-[360px]:[zoom:0.62]"><div class="group-hover:scale-105 transition-all duration-750"><img src="./images/hibiscus-tea.webp" alt="Hibiscus Tea" class="w-52 h-36  pl-4 pt-3 "><h1 class="text-black text-3xl ml-8">Hibiscus Tea</h1></div><button class="w-36 h-8 rounded-[5px] mt-16 ml-10 text-white bg-lime-950">Order</button></div>
+      <div class="bg-amber-700 w-56 h-80 rounded-2xl group overflow-hidden max-[500px]:[zoom:0.72] max-[360px]:[zoom:0.62]"><div class="group-hover:scale-105 transition-all duration-750"><img src="./images/tea.webp" alt="Tea" class="w-52 h-36  pl-4 pt-3 "><h1 class="text-black text-3xl ml-24">Tea</h1></div><button class="w-36 h-8 rounded-[5px] mt-16 ml-10 text-white bg-lime-950">Order</button></div>
+      <div class="bg-amber-700 w-56 h-80 rounded-2xl group overflow-hidden max-[500px]:[zoom:0.72] max-[360px]:[zoom:0.62]"><div class="group-hover:scale-105 transition-all duration-750"><img src="./images/lavender-tea.webp" alt="Lavender Tea" class="w-52 h-36  pl-3 pt-3 "><h1 class="text-black text-3xl ml-6">Lavender Tea</h1></div><button class="w-36 h-8 rounded-[5px] mt-16 ml-10 text-white bg-lime-950">Order</button></div>
+      <div class="bg-amber-700 w-56 h-80 rounded-2xl group overflow-hidden max-[500px]:[zoom:0.72] max-[360px]:[zoom:0.62]"><div class="group-hover:scale-105 transition-all duration-750"><img src="./images/mocha.webp" alt="Mocha" class="w-52 h-36  pl-3 pt-3 "><h1 class="text-black text-3xl ml-16">Mocha</h1></div><button class="w-36 h-8 rounded-[5px] mt-16 ml-10 text-white bg-lime-950">Order</button></div>
+      <div class="bg-amber-700 w-56 h-80 rounded-2xl group overflow-hidden max-[500px]:[zoom:0.72] max-[360px]:[zoom:0.62]"><div class="group-hover:scale-105 transition-all duration-750"><img src="./images/cold-brew.webp" alt="Cold Brew" class="w-52 h-36  pl-3 pt-3 "><h1 class="text-black text-3xl ml-12">Cold Brew</h1></div><button class="w-36 h-8 rounded-[5px] mt-16 ml-10 text-white bg-lime-950">Order</button></div>
+      <div class="bg-amber-700 w-56 h-80 rounded-2xl group overflow-hidden max-[500px]:[zoom:0.72] max-[360px]:[zoom:0.62]"><div class="group-hover:scale-105 transition-all duration-750"><img src="./images/caramel-macchiato.webp" alt="Caramel Macchiato" class="w-52 h-36  pl-3 pt-3 "><h1 class="text-black text-3xl ml-12">Caramel Macchiato</h1></div><button class="w-36 h-8 rounded-[5px] mt-8 ml-10 text-white bg-lime-950">Order</button></div>
+      <div class="bg-amber-700 w-56 h-80 rounded-2xl group overflow-hidden max-[500px]:[zoom:0.72] max-[360px]:[zoom:0.62]"><div class="group-hover:scale-105 transition-all duration-750"><img src="./images/cappuccino.webp" alt="Cappuccino" class="w-52 h-36  pl-3 pt-3 "><h1 class="text-black text-3xl ml-8">Cappuccino</h1></div><button class="w-36 h-8 rounded-[5px] mt-16 ml-10 text-white bg-lime-950">Order</button></div>
+      <div class="bg-amber-700 w-56 h-80 rounded-2xl group overflow-hidden max-[500px]:[zoom:0.72] max-[360px]:[zoom:0.62]"><div class="group-hover:scale-105 transition-all duration-750"><img src="./images/matcha.webp" alt="Matcha" class="w-52 h-36  pl-3 pt-3 "><h1 class="text-black text-3xl ml-14">Matcha</h1></div><button class="w-36 h-8 rounded-[5px] mt-16 ml-10 text-white bg-lime-950">Order</button></div>
+      <div class="bg-amber-700 w-56 h-80 rounded-2xl group overflow-hidden max-[500px]:[zoom:0.72] max-[360px]:[zoom:0.62]"><div class="group-hover:scale-105 transition-all duration-750"><img src="./images/karak-tea.webp" alt="Karak Tea" class="w-52 h-36  pl-3 pt-3 "><h1 class="text-black text-3xl ml-12">Karak Tea</h1></div><button class="w-36 h-8 rounded-[5px] mt-16 ml-10 text-white bg-lime-950">Order</button></div>
+      <div class="bg-amber-700 w-56 h-80 rounded-2xl group overflow-hidden max-[500px]:[zoom:0.72] max-[360px]:[zoom:0.62]"><div class="group-hover:scale-105 transition-all duration-750"><img src="./images/hot-chocolate.webp" alt="Hot Chocolate" class="w-52 h-36  pl-3 pt-3 "><h1 class="text-black text-3xl ml-4">Hot Chocolate</h1></div><button class="w-36 h-8 rounded-[5px] mt-16 ml-10 text-white bg-lime-950">Order</button></div>
+    </div>
+  </section>
+
+    <!-- section2 stories-->
+  
+  <section> 
+    <div class="w-full relative scroll-mt-24"  id="stories">
+      <img src="./images/story.webp" alt="A hand writing in a notebook" class="w-[89%] h-112 ml-[72px] mt-36 rounded-3xl max-xl:block max-xl:w-[92%] max-xl:mx-auto max-xl:mt-20 max-xl:object-cover max-sm:object-left">
+     <div class="absolute bottom-10 mb-24 group max-xl:bottom-0 max-xl:mb-12 max-xl:left-[4%] max-xl:right-[4%]">
+      <h1 class="font-playfair text-4xl text-black ml-36 mb-5  max-xl:ml-8 max-xl:mr-4 max-sm:text-2xl max-sm:ml-5">Everyone Here Has a Story...</h1>  
+      <h1 class="font-playfair text-4xl text-black ml-36 mb-5  max-xl:ml-8 max-xl:mr-4 max-sm:text-2xl max-sm:ml-5">You Can Write Yours Too</h1>
+      <br>
+      <br>
+      <br>
+      <br>
+      <button class="w-24 h-8 group-hover:scale-120  transition-all duration-700 cursor-pointer text-white bg-amber-950 ml-36 rounded-2xl max-xl:ml-8 max-sm:ml-5">write now</button>
+     
+    </div>
+  </section>
+
+  <!-- about us -->
+
+  <section id="about" class="scroll-mt-24">
+    <div class=" w-full h-160 mt-36 bg-lime-950 flex max-xl:h-auto max-xl:py-16 max-xl:justify-center max-xl:items-center max-xl:gap-10 max-xl:px-4 max-lg:flex-col max-sm:mt-20">
+      <div class="pt-8 max-xl:pt-0">
+        <img src="./images/about.webp" alt="Street view of a cafe with outdoor tables" class="h-104 w-96 ml-56 mt-24 rounded-4xl max-xl:m-0 max-xl:h-auto max-xl:max-w-full max-xl:aspect-[12/13]">
+      </div>
+      <div class="w-96 h-104 bg-amber-200 ml-48 mt-33 rounded-4xl max-xl:m-0 max-xl:h-auto max-xl:max-w-full max-xl:pt-2 max-xl:pr-6 max-xl:pb-6">
+        <h1 class="text-2xl font-playfair text-black mt-4 ml-6">We believe coffee is more than just a drink.</h1>
+        <h1 class="text-2xl font-playfair text-black mt-4 ml-6">It's a moment of peace , a reason to smile,</h1>
+        <h1 class="text-2xl font-playfair text-black mt-4 ml-6">and a chance to connect. Every cup is made</h1>
+        <h1 class="text-2xl font-playfair text-black mt-4 ml-6">with love , passion, and care.Welcome to our</h1>
+        <h1 class="text-2xl font-playfair text-black mt-4 ml-6">little corner of happiness.</h1>
+
+
+
+      </div>
+      
+    </div>
+  </section>
+
+   <!-- contact -->
+
+  <section id="contact" class="scroll-mt-24">
+   <div class=" bg-amber-900 p-8">
+    <div class="w-full h-48 justify-center bg-amber-900 max-xl:h-auto max-xl:justify-center max-xl:items-center max-xl:gap-8 max-xl:py-16 max-lg:flex-col">
+     <div class="flex justify-around">
+      <div><img src="./images/logo.webp" alt="" class="w-48 h-24 "></div>
+      <div>
+        <p class="text-white font-bold text-3xl">Quick access :</p>
+        <ul class="text-center">
+          <li><a href="#home" class="text-white font-bold">Home</a></li>
+          <li><a href="#menu" class="text-white font-bold">Menu</a></li>
+          <li><a href="#stories" class="text-white font-bold">Stories</a></li>
+          <li><a href="#about" class="text-white font-bold">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-3xl text-white bg-amber-600 rounded-2xl px-4">Contact Us :</p>
+        <ul>
+          <li class="flex text-white py-2"><p><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-phone"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" /></svg></p><p class="px-1">+44 1234 123456 </p></li>
+          <li class="flex text-white py-2"><p><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-instagram"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" /><path d="M8.5 12a3.5 3.5 0 1 0 7 0a3.5 3.5 0 0 0 -7 0" /><path d="M17 7v.01" /></svg></p><p class="px-1">story-blew</p></li>
+        </ul>
+      </div>
+     </div>
+
+
+    <div class="w-160 h-16 flex justify-center items-center bg-amber-950 ml-80  rounded-3xl  max-xl:w-full max-xl:max-w-220 max-xl:h-auto max-xl:mx-auto max-xl:px-4 max-xl:py-8 max-xl:text-center"><h1 class="font-playfair text-2xl text-white max-sm:text-xl">Create by : Arsalan Salimibeni</h1></div>
+   </div>
+  </section>
+
+  
+  <script>
+    // close the mobile menu after a link is clicked
+    document.querySelectorAll('nav a').forEach((link) => {
+      link.addEventListener('click', () => {
+        document.getElementById('menu-toggle').checked = false;
+      });
+    });
+  </script>
+</body>
+</html>
